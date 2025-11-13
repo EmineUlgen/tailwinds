@@ -1,0 +1,81 @@
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Utility Classes Overview</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+  <style>
+    /* Simple scroll animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
+
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+           Emine ulgen
+        </div> 
+        <div>
+ <body class="bg-amber-100 text-gray-800 font-['Raleway']">
+  <header class="bg-gradient-to-r from-pink-300 to-pink-400 p-4 shadow-md">
+    <nav class="flex justify-center gap-6 text-white font-semibold">
+      <a href="index.html">Home</a>
+      <a href="page1.html">Week 1</a>
+      <a href="page2.html">Week 2</a>
+      <a href="page3.html">Week 3</a>
+      <a href="page4.html">Week 4</a>
+      <a href="page5.html">Week 5</a>
+    </nav>
+  </header>
+
+  <main class="container mx-auto mt-10 p-6">
+    <section class="bg-white/70 backdrop-blur-sm rounded-xl p-6 shadow-md">
+      <h1 class="text-3xl font-bold mb-2">Welkom bij mijn projectdocumentatie</h1>
+      <h2 class="text-lg font-semibold mb-4 opacity-80">Lost in Tra(i)nslation – Meertalige treinborden</h2>
+      <p>Dit project volgt mijn proces van het ontwerpen en coderen van meertalige informatieschermen voor Belgische stations.</p>
+    </section>
+  </main>
+
+            </ul>
+        </div>
+        <page>
+            <h1>Welkom bij mijn projectdocumentatie</h1>
+            <h2>Lost in Tra(i)nslation – Meertalige treinborden</h2>
+
+            <p>
+                Dit projectdocument volgt mijn proces voor het ontwerpen en coderen van meertalige informatieschermen voor Belgische treinstations. 
+                Hier documenteer ik de evolutie van week 1 tot week 5: van low-fidelity prototypes, mid-fidelity schetsen en Figma ontwerpen, tot de implementatie van HTML & CSS.
+            </p>
+
+            <p>
+                Op deze website vind je een overzicht per week met mijn ontwerpbeslissingen, experimenten met typografie, kleuren, witruimte en layout, en de implementatie van de treinborden in HTML & CSS. 
+                Klik op de links aan de linkerkant om naar de documentatie van elke week te navigeren.
+            </p>
+
+            <p>
+                Dit project helpt mij niet alleen de technische kant van webontwikkeling te leren, maar ook het proces van UX/UI design en het structureren van informatie op een toegankelijke en visueel aantrekkelijke manier.
+            </p>
+        </page>
+    </div>
+    <button id="topBtn" class="fixed bottom-6 right-6 bg-pink-400 text-white p-3 rounded-full shadow-lg hidden hover:bg-pink-500 transition">
+    ↑
+  </button>
+  <body class="font-['Raleway']">
+
+</body>
+</html>
